@@ -16,7 +16,7 @@ public class BreakableObject : MonoBehaviour
         if (impact > minImpact) GetDamage(impact / resistance);
     }
 
-    private void GetDamage(float damage)
+    public void GetDamage(float damage)
     {
         health -= damage;
 
