@@ -50,7 +50,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3d32bccd7745e1244ac713ec8fb35b49, type: 3}
       propertyPath: m_Name
-      value: Icosphere
+      value: BreakableObject
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3d32bccd7745e1244ac713ec8fb35b49, type: 3}
       propertyPath: m_IsActive
@@ -142,9 +142,9 @@ MonoBehaviour:
   scorePerObject: 19
   maxDamage: 5
   brokenObjectPrefab: {fileID: 3658842804458649029, guid: 34fb7ae18af397841aa2f421c9ad016f, type: 3}
-  brokenAudioClip: {fileID: 8300000, guid: 088c59c0afba5c3479718af5978921bd, type: 3}
-  collidedWithCatAudioClip: {fileID: 8300000, guid: 4c2170ed096cf2745bc7e1c8db6068c2, type: 3}
-  collidedWithObjectAudioClip: {fileID: 8300000, guid: b26df32f103c1b84c8c88a3af6f84e0f, type: 3}
+  brokenAudioClip: {fileID: 8300000, guid: d4d1c7df6a900584493c45d876c7513e, type: 3}
+  collidedWithCatAudioClip: {fileID: 8300000, guid: 71ad915024c32f34ca3a4f20e30bea20, type: 3}
+  collidedWithObjectAudioClip: {fileID: 8300000, guid: f558c28f058b3cf49b6b7677e22ec7b0, type: 3}
   currentDamage: 0
 --- !u!82 &6933606900474208155
 AudioSource:
