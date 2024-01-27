@@ -47,8 +47,9 @@ public class ObjectToBreak : MonoBehaviour
     /// <returns></returns>
     private int CalculateDamage(Collision collision)
     {
-        int accumulatedForce = 5;                               // TODO: insert real value
-        currentDamage += (accumulatedForce * 1) / resistance;   // TODO: GameManager's "damageFactor"'s value instead of 1
+        float impact = collision.impulse.magnitude;
+        Debug.Log("Impact: " + impact);
+        currentDamage += (int)((impact * 1) / resistance);   // TODO: GameManager's "damageFactor"'s value instead of 1
         return currentDamage;
     }
 
