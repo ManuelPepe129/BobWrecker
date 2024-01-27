@@ -17,7 +17,7 @@ public class ScoreManager : MonoBehaviour
 
         if (CurrrentScore >= scoreToWin )
         {
-            // GameManager.Win()
+            GameManager.Instance.Win();
         }
     }
 }
