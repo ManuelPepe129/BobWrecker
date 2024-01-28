@@ -13,6 +13,7 @@ public class ObjectToBreak : MonoBehaviour
     [SerializeField][Range(1, 100)] int maxDamage;
 
     [SerializeField] GameObject brokenObjectPrefab;
+    [SerializeField] ParticleSystem smokeVfx;
     [SerializeField] AudioClip brokenAudioClip;
     [SerializeField] AudioClip collidedWithCatAudioClip;
     [SerializeField] AudioClip collidedWithObjectAudioClip;
@@ -91,11 +92,14 @@ public class ObjectToBreak : MonoBehaviour
     {
         if (currentDamage >= maxDamage)
         {
-            scoreManager.IncrementScore(scorePerObject * GameManager.Instance.ScoreFactorForRupture);
+            // TODO: call increment of score
+            // Ex. IncrementScore(scorePerObject * scoreFactorForRupture);
+            if (scoreManager) scoreManager.IncrementScore(scorePerObject * 1);
 
             collisionPosition = transform.position;
 
-            Instantiate(brokenObjectPrefab, collisionPosition, Quaternion.identity);
+            //Instantiate(brokenObjectPrefab, collisionPosition, Quaternion.identity);
+            Instantiate(smokeVfx, collisionPosition, Quaternion.identity);
             broken = true;
             gameObject.GetComponent<MeshRenderer>().enabled = false;
 
@@ -103,7 +107,7 @@ public class ObjectToBreak : MonoBehaviour
             
         }
 
-        scoreManager.IncrementScore(scorePerObject);
+        if (scoreManager) scoreManager.IncrementScore(scorePerObject);
     }
 
     /// <summary>

@@ -574,6 +574,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3801232326739610815, guid: 80571ef6819226d4a9729e104f10c31a, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1983957280}
     - target: {fileID: 5171122229600031534, guid: 80571ef6819226d4a9729e104f10c31a, type: 3}
       propertyPath: m_Name
       value: Icosphere
