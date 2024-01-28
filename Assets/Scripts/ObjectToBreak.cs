@@ -23,11 +23,13 @@ public class ObjectToBreak : MonoBehaviour
     AudioSource audioSource;
     Vector3 collisionPosition;
     bool broken = false;
+    public ScoreManager scoreManager;
 
     private void Start()
     {
         currentDamage = 0;
         audioSource = GetComponent<AudioSource>();
+        scoreManager = FindObjectOfType<ScoreManager>();
     }
 
     private void OnCollisionEnter(Collision collision)
@@ -91,6 +93,7 @@ public class ObjectToBreak : MonoBehaviour
         {
             // TODO: call increment of score
             // Ex. IncrementScore(scorePerObject * scoreFactorForRupture);
+            scoreManager.IncrementScore(scorePerObject * 1);
 
             collisionPosition = transform.position;
 
@@ -102,8 +105,7 @@ public class ObjectToBreak : MonoBehaviour
             
         }
 
-        // TODO: call increment of score
-        // Ex. IncrementScore(scorePerObject);
+        scoreManager.IncrementScore(scorePerObject);
     }
 
     /// <summary>
