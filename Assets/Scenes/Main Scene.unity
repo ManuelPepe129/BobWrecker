@@ -590,6 +590,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2044276147}
     m_Modifications:
+    - target: {fileID: 112442421568603379, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
+      propertyPath: maxDamage
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 112442421568603379, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
+      propertyPath: scorePerObject
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 211464829778829731, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
+      propertyPath: scorePerObject
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 1125722061912611071, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.194
@@ -630,9 +642,49 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1576208013883253121, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
+      propertyPath: maxDamage
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1576208013883253121, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
+      propertyPath: scorePerObject
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 2216855216821672470, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
+      propertyPath: resistance
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2216855216821672470, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
+      propertyPath: scorePerObject
+      value: 15
+      objectReference: {fileID: 0}
     - target: {fileID: 2240554433719109880, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
       propertyPath: m_Mass
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2675637758416518388, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
+      propertyPath: maxDamage
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 2675637758416518388, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
+      propertyPath: scorePerObject
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 2716371672552168726, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
+      propertyPath: scorePerObject
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2720833039394911519, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
+      propertyPath: scorePerObject
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 3009922134986424803, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
+      propertyPath: scorePerObject
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 3151452520478884356, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
+      propertyPath: scorePerObject
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 4284844492576237266, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
       propertyPath: m_Size.x
@@ -641,6 +693,38 @@ PrefabInstance:
     - target: {fileID: 4754781636925496521, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
       propertyPath: m_Name
       value: Living Room Forniture
+      objectReference: {fileID: 0}
+    - target: {fileID: 6077867311318482636, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
+      propertyPath: maxDamage
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 6077867311318482636, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
+      propertyPath: resistance
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6077867311318482636, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
+      propertyPath: scorePerObject
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 6688172435885204122, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
+      propertyPath: scorePerObject
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 6802551047640986375, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
+      propertyPath: scorePerObject
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8444052095678911972, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
+      propertyPath: maxDamage
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8444052095678911972, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
+      propertyPath: scorePerObject
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8716490367705519954, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
+      propertyPath: scorePerObject
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
