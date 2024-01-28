@@ -92,9 +92,7 @@ public class ObjectToBreak : MonoBehaviour
     {
         if (currentDamage >= maxDamage)
         {
-            // TODO: call increment of score
-            // Ex. IncrementScore(scorePerObject * scoreFactorForRupture);
-            if (scoreManager) scoreManager.IncrementScore(scorePerObject * 1);
+            if (scoreManager) scoreManager.IncrementScore(scorePerObject * GameManager.Instance.ScoreFactorForRupture);
 
             collisionPosition = transform.position;
 
