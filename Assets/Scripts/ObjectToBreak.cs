@@ -13,6 +13,7 @@ public class ObjectToBreak : MonoBehaviour
     [SerializeField][Range(1, 100)] int maxDamage;
 
     [SerializeField] GameObject brokenObjectPrefab;
+    [SerializeField] ParticleSystem smokeVfx;
     [SerializeField] AudioClip brokenAudioClip;
     [SerializeField] AudioClip collidedWithCatAudioClip;
     [SerializeField] AudioClip collidedWithObjectAudioClip;
@@ -97,7 +98,8 @@ public class ObjectToBreak : MonoBehaviour
 
             collisionPosition = transform.position;
 
-            Instantiate(brokenObjectPrefab, collisionPosition, Quaternion.identity);
+            //Instantiate(brokenObjectPrefab, collisionPosition, Quaternion.identity);
+            Instantiate(smokeVfx, collisionPosition, Quaternion.identity);
             broken = true;
             gameObject.GetComponent<MeshRenderer>().enabled = false;
 
