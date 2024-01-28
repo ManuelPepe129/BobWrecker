@@ -25,6 +25,11 @@ public class PlayerActions : MonoBehaviour
         {
             StartCoroutine(ClawHit());
         }
+        
+        if (Input.GetButtonDown("Cancel"))
+        {
+            Application.Quit();
+        }
 
         timeToNextClawHit += Time.deltaTime;
 
