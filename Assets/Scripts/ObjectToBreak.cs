@@ -94,7 +94,7 @@ public class ObjectToBreak : MonoBehaviour
         {
             // TODO: call increment of score
             // Ex. IncrementScore(scorePerObject * scoreFactorForRupture);
-            scoreManager.IncrementScore(scorePerObject * 1);
+            if (scoreManager) scoreManager.IncrementScore(scorePerObject * 1);
 
             collisionPosition = transform.position;
 
@@ -107,7 +107,7 @@ public class ObjectToBreak : MonoBehaviour
             
         }
 
-        scoreManager.IncrementScore(scorePerObject);
+        if (scoreManager) scoreManager.IncrementScore(scorePerObject);
     }
 
     /// <summary>
