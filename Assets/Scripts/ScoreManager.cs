@@ -4,18 +4,15 @@ using TMPro;
 using UnityEngine;
 
 public class ScoreManager : MonoBehaviour
-{
-    [SerializeField] int scoreToWin = 1000;
-    [SerializeField] TextMeshProUGUI textMeshPro;
-
+{      
     public int CurrrentScore { get; private set; }
 
     public void IncrementScore(int score)
     {
         CurrrentScore += score;
-        textMeshPro.text = $"Score: {CurrrentScore}";
+        GameManager.Instance.UIScore.text = $"Score: {CurrrentScore}";
 
-        if (CurrrentScore >= scoreToWin )
+        if (CurrrentScore >= GameManager.Instance.ScoreToWin)
         {
             GameManager.Instance.Win();
         }

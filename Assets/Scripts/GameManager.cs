@@ -7,6 +7,11 @@ public class GameManager : MonoBehaviour
 {
     [SerializeField] private float GameTimeInSeconds;
     [SerializeField] private TextMeshProUGUI UITime;
+    [SerializeField] public TextMeshProUGUI UIScore;
+    [SerializeField] private TextMeshProUGUI UIWin;
+    [SerializeField] private TextMeshProUGUI UILoose;
+    [SerializeField] private ScoreManager ScoreManager;
+    public int ScoreToWin { get; private set; } = 20;
 
     private static GameManager instance;
     private float remainingTime;
@@ -29,8 +34,11 @@ public class GameManager : MonoBehaviour
             return;
         }
 
-        instance = this;
+        instance = this;       
+    }
 
+    private void Start()
+    {
         //Set timer
         timerOn = true;
         remainingTime = GameTimeInSeconds;
@@ -41,7 +49,7 @@ public class GameManager : MonoBehaviour
         //Check timer
         if (timerOn)
         {
-            if(remainingTime > 0)
+            if (remainingTime > 0)
             {
                 //Update timer and UI
                 remainingTime -= Time.deltaTime;
@@ -51,23 +59,36 @@ public class GameManager : MonoBehaviour
                     float seconds = Mathf.FloorToInt(remainingTime % 60);
                     UITime.text = string.Format("{0:00}:{1:00}", minutes, seconds);
                 }
-            } else
+            }
+            else
             {
                 remainingTime = 0;
                 timerOn = false;
-                //Time ended: you loose
-                Loose();
+
+                if (ScoreManager.CurrrentScore >= ScoreToWin)
+                {
+                    Win();
+                }
+                else
+                {
+                    //Time ended: you loose
+                    Loose();
+                }               
             }            
         }
     }
 
     public void Win()
     {
-        //hai fatto abbastanza punti in tempo
+        UIWin.gameObject.SetActive(true);
+        UITime.gameObject.SetActive(false);
+        UIScore.gameObject.SetActive(false);
     }
 
     public void Loose()
     {
-        //è scaduto il tempo
+        UILoose.gameObject.SetActive(true);
+        UITime.gameObject.SetActive(false);
+        UIScore.gameObject.SetActive(false);
     }
 }
