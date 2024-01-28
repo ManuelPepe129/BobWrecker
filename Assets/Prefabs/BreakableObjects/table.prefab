@@ -234,9 +234,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95c8ae702753f194d97e24f0eb5a188e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  resistance: 2
-  scorePerObject: 19
-  maxDamage: 5
+  resistance: 1
+  scorePerObject: 25
+  maxDamage: 3
+  minImpact: 0.2
   brokenObjectPrefab: {fileID: 3658842804458649029, guid: 34fb7ae18af397841aa2f421c9ad016f, type: 3}
   smokeVfx: {fileID: 417761080263594739, guid: 7800b8f6b712bfe49bd663eeb3ebe1e4, type: 3}
   brokenAudioClip: {fileID: 8300000, guid: d4d1c7df6a900584493c45d876c7513e, type: 3}

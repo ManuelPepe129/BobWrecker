@@ -11,7 +11,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] private TextMeshProUGUI UIWin;
     [SerializeField] private TextMeshProUGUI UILoose;
     [SerializeField] private ScoreManager ScoreManager;
-    public int ScoreToWin { get; private set; } = 20;
+    public int ScoreToWin { get; private set; } = 200;
 
     private static GameManager instance;
     private float remainingTime;
@@ -21,7 +21,7 @@ public class GameManager : MonoBehaviour
     /// Score increment related to an object when it's broken
     /// </summary>
     [Tooltip("Score increment related to an object when it's broken")]
-    public int ScoreFactorForRupture { get; private set; } = 10;
+    public int ScoreFactorForRupture { get; private set; } = 1;
 
     public static GameManager Instance
     { get { return instance; } }

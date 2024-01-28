@@ -11,6 +11,7 @@ public class ObjectToBreak : MonoBehaviour
     [SerializeField][Range(1, 50)] int scorePerObject;
     [Tooltip("To check if object is broken")]
     [SerializeField][Range(1, 100)] int maxDamage;
+    [SerializeField] private float minImpact = 5f;
 
     [SerializeField] GameObject brokenObjectPrefab;
     [SerializeField] ParticleSystem smokeVfx;
@@ -24,7 +25,7 @@ public class ObjectToBreak : MonoBehaviour
     AudioSource audioSource;
     Vector3 collisionPosition;
     bool broken = false;
-    public ScoreManager scoreManager;
+    public ScoreManager scoreManager;    
 
     private void Start()
     {
@@ -52,7 +53,7 @@ public class ObjectToBreak : MonoBehaviour
     {
         float impact = collision.impulse.magnitude;
         Debug.Log("Impact: " + impact);
-        currentDamage += (int)((impact * 1) / resistance);   // TODO: GameManager's "damageFactor"'s value instead of 1
+        if (impact > minImpact) currentDamage += (int)((impact * 1) / resistance);   // TODO: GameManager's "damageFactor"'s value instead of 1
         return currentDamage;
     }
 
@@ -105,7 +106,7 @@ public class ObjectToBreak : MonoBehaviour
             
         }
 
-        if (scoreManager) scoreManager.IncrementScore(scorePerObject);
+        //if (scoreManager) scoreManager.IncrementScore(scorePerObject);
     }
 
     /// <summary>
