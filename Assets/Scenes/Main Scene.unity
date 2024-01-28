@@ -97,7 +97,7 @@ LightmapSettings:
     m_ExportTrainingData: 0
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
-  m_LightingDataAsset: {fileID: 0}
+  m_LightingDataAsset: {fileID: 112000000, guid: e4b5573287a6f974dbd1919ab35138ce, type: 2}
   m_LightingSettings: {fileID: 0}
 --- !u!196 &4
 NavMeshSettings:
@@ -596,7 +596,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 112442421568603379, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
       propertyPath: scorePerObject
-      value: 5
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 211464829778829731, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
       propertyPath: scorePerObject
@@ -648,7 +648,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1576208013883253121, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
       propertyPath: scorePerObject
-      value: 10
+      value: 15
       objectReference: {fileID: 0}
     - target: {fileID: 2216855216821672470, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
       propertyPath: resistance
@@ -656,7 +656,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2216855216821672470, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
       propertyPath: scorePerObject
-      value: 15
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 2240554433719109880, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
       propertyPath: m_Mass
@@ -668,7 +668,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2675637758416518388, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
       propertyPath: scorePerObject
-      value: 10
+      value: 15
       objectReference: {fileID: 0}
     - target: {fileID: 2716371672552168726, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
       propertyPath: scorePerObject
@@ -720,7 +720,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8444052095678911972, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
       propertyPath: scorePerObject
-      value: 10
+      value: 15
       objectReference: {fileID: 0}
     - target: {fileID: 8716490367705519954, guid: 8569de16f734ca84c90bcfa73048b574, type: 3}
       propertyPath: scorePerObject
