@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using TMPro;
+using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
@@ -76,6 +77,11 @@ public class GameManager : MonoBehaviour
                 }               
             }            
         }
+
+        if (Input.GetKeyDown(KeyCode.Escape))
+        {
+            Application.Quit();
+        }
     }
 
     public void Win()
@@ -83,6 +89,7 @@ public class GameManager : MonoBehaviour
         UIWin.gameObject.SetActive(true);
         UITime.gameObject.SetActive(false);
         UIScore.gameObject.SetActive(false);
+        StartCoroutine(WaitBeforeMenu());
     }
 
     public void Loose()
@@ -90,5 +97,12 @@ public class GameManager : MonoBehaviour
         UILoose.gameObject.SetActive(true);
         UITime.gameObject.SetActive(false);
         UIScore.gameObject.SetActive(false);
+        StartCoroutine(WaitBeforeMenu());
+    }
+
+    IEnumerator WaitBeforeMenu()
+    {
+        yield return new WaitForSeconds(5);
+        SceneManager.LoadSceneAsync(0);
     }
 }
