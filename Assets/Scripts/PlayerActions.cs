@@ -54,9 +54,11 @@ public class PlayerActions : MonoBehaviour
                 //Debug.Log("Hit " + hit.rigidbody.gameObject.name + timeToNextClawHit);
                 if (hit.rigidbody) hit.rigidbody.AddForce(transform.TransformDirection(Vector3.forward) * clawStrength, ForceMode.Impulse);
 
-                BreakableObject bo = hit.rigidbody.gameObject.GetComponent<BreakableObject>();
-                if (bo) bo.GetDamage(clawDamage);
-
+                if (hit.collider)
+                {
+                    BreakableObject bo = hit.collider.gameObject.GetComponent<BreakableObject>();
+                    if (bo) bo.GetDamage(clawDamage);
+                }
                 yield break;
             }
         }
