@@ -93,13 +93,13 @@ MonoBehaviour:
   resistance: 2
   scorePerObject: 19
   maxDamage: 5
+  minImpact: 5
   brokenObjectPrefab: {fileID: 3658842804458649029, guid: 34fb7ae18af397841aa2f421c9ad016f, type: 3}
   smokeVfx: {fileID: 417761080263594739, guid: 7800b8f6b712bfe49bd663eeb3ebe1e4, type: 3}
   brokenAudioClip: {fileID: 8300000, guid: d4d1c7df6a900584493c45d876c7513e, type: 3}
   collidedWithCatAudioClip: {fileID: 8300000, guid: 71ad915024c32f34ca3a4f20e30bea20, type: 3}
   collidedWithObjectAudioClip: {fileID: 8300000, guid: f558c28f058b3cf49b6b7677e22ec7b0, type: 3}
   currentDamage: 0
-  scoreManager: {fileID: 0}
 --- !u!82 &6933606900474208155
 AudioSource:
   m_ObjectHideFlags: 0
@@ -109,7 +109,7 @@ AudioSource:
   m_GameObject: {fileID: 5171122229600031534}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: 4452616309006255483, guid: 0326e830ee4d55f4ca7c665cb41105a6, type: 2}
   m_audioClip: {fileID: 0}
   m_PlayOnAwake: 1
   m_Volume: 1
@@ -156,7 +156,7 @@ AudioSource:
     m_Curve:
     - serializedVersion: 3
       time: 0
-      value: 0
+      value: 1
       inSlope: 0
       outSlope: 0
       tangentMode: 0
