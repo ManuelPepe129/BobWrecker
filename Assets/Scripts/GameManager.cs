@@ -103,6 +103,7 @@ public class GameManager : MonoBehaviour
     IEnumerator WaitBeforeMenu()
     {
         yield return new WaitForSeconds(5);
+        Cursor.lockState = CursorLockMode.Locked;
         SceneManager.LoadSceneAsync(0);
     }
 }
