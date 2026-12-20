@@ -6,7 +6,7 @@ A 3D third-person game made in about 48 hours by a team of six at the [Global Ga
 
 ## My role
 
-Developer. What I worked on:
+Tech lead; contributed to game development and game design. What I worked on:
 
 - Project and repository setup, with a branch per issue and pull requests to merge features during the jam
 - The third-person player setup and the player actions
