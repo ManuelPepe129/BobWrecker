@@ -1,0 +1,6 @@
+# Keep GitHub language stats focused on the team's own code
+Assets/Invector-3rdPersonController_LITE/** linguist-vendored
+Assets/StarterAssets/** linguist-vendored
+"Assets/Simple FX Kit/**" linguist-vendored
+Assets/Thirdparty/** linguist-vendored
+"Assets/TextMesh Pro/**" linguist-vendored
